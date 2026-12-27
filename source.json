@@ -26,10 +26,10 @@
         {
           "version": "1.0.6",
           "buildVersion": "6",
-          "date": "2026-12-27T14:24:23Z",
-          "localizedDescription": "ファイル管理アプリ追加（コレクション階層、オフライン再生、ミニ／全画面プレイヤー、スリープタイマー、出力先表示）",
+          "date": "2026-12-27T14:28:40Z",
+          "localizedDescription": "ブックマーク（10件まで）と埋め込みブラウザ追加。ブラウザのダウンロードはダウンロード済みフォルダへ。画面遷移アニメーション速度設定（1×/1.5×）、LDACランプ（QCC Dongle Pro経由再生中は緑点灯・推定）",
           "downloadURL": "https://raw.githubusercontent.com/Unofficial-site/zphone-source/main/MuContainer.ipa",
-          "size": 743751,
+          "size": 742723,
           "minOSVersion": "26.0"
         },
         {
