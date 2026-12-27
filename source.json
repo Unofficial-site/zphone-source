@@ -24,6 +24,15 @@
       },
       "versions": [
         {
+          "version": "1.0.7",
+          "buildVersion": "7",
+          "date": "2026-12-27T14:46:23Z",
+          "localizedDescription": "＋メニュー（コレクションを作る／ファイルを追加／選択、削除は選択中のみ）、移動、ダウンロードタブ整理、ブックマークPC版/モバイル版、アニメーション速度0.1〜2×・種類、OLED純黒、省電力",
+          "downloadURL": "https://raw.githubusercontent.com/Unofficial-site/zphone-source/main/MuContainer.ipa",
+          "size": 778475,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.6",
           "buildVersion": "6",
           "date": "2026-12-27T14:28:40Z",
