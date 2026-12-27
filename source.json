@@ -24,6 +24,15 @@
       },
       "versions": [
         {
+          "version": "1.0.8",
+          "buildVersion": "8",
+          "date": "2026-12-27T14:50:18Z",
+          "localizedDescription": "ブックマーク制限なし（無制限）",
+          "downloadURL": "https://raw.githubusercontent.com/Unofficial-site/zphone-source/main/MuContainer.ipa",
+          "size": 777777,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.7",
           "buildVersion": "7",
           "date": "2026-12-27T14:46:23Z",
